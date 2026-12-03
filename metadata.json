@@ -1,0 +1,6 @@
+{
+  "name": "SSC CHSL 2026: 15-Day PYQ & AI Shorts Sprint",
+  "description": "15-day SSC CHSL (10+2) 2026 exam preparation platform powered by 20-year PYQ repeat analysis, Class-1-simple animated explainer shorts with AI voiceover, and 10-second speed tricks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
